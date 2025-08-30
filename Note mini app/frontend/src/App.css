@@ -1,0 +1,119 @@
+/* Reset */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f0f9ff, #e0e7ff);
+  color: #1f2937;
+}
+
+/* Page container */
+.page-container {
+  text-align: center;
+  width: 100%;
+  max-width: 700px;
+  padding: 20px;
+}
+
+/* Heading texts */
+.outside-text {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+  color: #111827;
+}
+
+.outside-subtext {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #6b7280;
+}
+
+/* App box */
+.app {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Input area */
+.todo-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input input,
+.todo-input textarea {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.todo-input input:focus,
+.todo-input textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Button */
+.todo-input button {
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.todo-input button:hover {
+  background: #1e40af;
+}
+
+/* Notes list */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  transition: transform 0.15s;
+}
+
+.todo-list li:hover {
+  transform: scale(1.02);
+}
+
+.todo-list li strong {
+  color: #111827;
+}
+
+.todo-list button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.todo-list button:hover {
+  background: #b91c1c;
+}
